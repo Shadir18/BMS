@@ -10,6 +10,6 @@
             @vite(['resources/sass/app.scss', 'resources/css/app.css', 'resources/js/app.jsx'])
     </head>
     <body>
-        
+        <div id="react-root"></div>
     </body>
 </html>
